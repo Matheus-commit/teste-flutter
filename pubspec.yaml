@@ -36,7 +36,22 @@ dependencies:
   cupertino_icons: ^1.0.8
   equatable: ^2.0.7
   dartz: ^0.10.1
-  intl: ^0.20.2
+  intl: ^0.19.0
+  
+  # State Management
+  flutter_bloc: ^8.1.6
+  bloc: ^8.1.4
+  
+  # UI Components
+  shimmer: ^3.0.0
+  
+  # Dependency Injection
+  get_it: ^8.0.2
+  
+  # Localization & Storage
+  flutter_localizations:
+    sdk: flutter
+  shared_preferences: ^2.3.3
 
 dev_dependencies:
   flutter_test:
@@ -48,12 +63,20 @@ dev_dependencies:
   # package. See that file for information about deactivating specific lint
   # rules and activating additional ones.
   flutter_lints: ^5.0.0
+  
+  # Testing
+  mocktail: ^1.0.4
+  bloc_test: ^9.1.7
+  
+  # Icons Generator
+  flutter_launcher_icons: ^0.13.1
 
 # For information on the generic Dart part of this file, see the
 # following page: https://dart.dev/tools/pub/pubspec
 
 # The following section is specific to Flutter packages.
 flutter:
+  generate: true
 
   # The following line ensures that the Material Icons font is
   # included with your application, so that you can use the icons in
@@ -61,9 +84,8 @@ flutter:
   uses-material-design: true
 
   # To add assets to your application, add an assets section, like this:
-  # assets:
-  #   - images/a_dot_burr.jpeg
-  #   - images/a_dot_ham.jpeg
+  assets:
+    - .github/assets/paymobi-logo.png
 
   # An image asset can refer to one or more resolution-specific "variants", see
   # https://flutter.dev/to/resolution-aware-images
@@ -90,3 +112,11 @@ flutter:
   #
   # For details regarding fonts from package dependencies,
   # see https://flutter.dev/to/font-from-package
+
+# Configuração do flutter_launcher_icons
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: ".github/assets/paymobi-logo.png"
+  adaptive_icon_background: "#232F69"
+  adaptive_icon_foreground: ".github/assets/paymobi-logo.png"

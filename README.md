@@ -78,3 +78,9 @@ Boa sorte! 🚀
       ├── main.dart                      # Ponto de entrada do app
   test/                                  # Testes unitários
   ```
+
+## 📄 Documentação Completa
+
+Para detalhes sobre todas as implementações, correções e melhorias realizadas, acesse:
+
+**[📋 DOCUMENTAÇÃO COMPLETA](DOCS/DOCUMENTACAO_COMPLETA.md)**
